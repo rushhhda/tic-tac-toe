@@ -14,4 +14,4 @@ A simple and interactive Tic Tac Toe game built using JavaScript.
 - JavaScript
 
 ## Live Demo
-👉 tictacctoegame.netlify.app
+👉 https://tictacctoegame.netlify.app
