@@ -57,3 +57,63 @@ h1 {
 .hide {
   display: none;
 }
+
+body {
+  background-color: #cfdbd5;
+  text-align: center;
+}
+
+h1 {
+  text-align: center;
+}
+
+.container {
+  text-align: center;
+  height: 70vh;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+}
+.game {
+  height: 60vmin;
+  width: 60vmin;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+}
+.btn {
+  height: 18vmin;
+  width: 18vmin;
+  box-shadow: 0 0 1px black;
+  border: none;
+  border-radius: 5px;
+  background-color: #e8eddf;
+  color: #030027;
+  font-size: 30px;
+  text-align: center;
+}
+
+.new {
+  background-color: #8a897c;
+  padding: 7px;
+  text-align: center;
+  margin-left: auto;
+  margin-right: auto;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  width: 100px;
+  height: 50px;
+}
+.msg {
+  font-size: 25px;
+  font-weight: bold;
+  color: #8a897c;
+  margin-bottom: 10px;
+}
+.hide {
+  display: none;
+}

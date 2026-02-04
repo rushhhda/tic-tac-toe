@@ -84,6 +84,3 @@ newGame.addEventListener("click", () => {
   playerO = true;
   msgcontainer.classList.add("hide");
 });
-newGame.addEventListener("click", () => {
-  console.log("clicked");
-});
